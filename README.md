@@ -43,7 +43,7 @@ up to the servers, Microsoft 365 and the business apps. I also take what I learn
 
 ### 📚 Documentation Library
 
-What I've studied, written up properly. The Linux and container notes were tested on my own RHEL lab, and every screenshot is real output: **47 chapters · 61 lab screenshots · 5 diagrams · full device configs**.
+What I've studied, written up properly. The Linux and container notes were tested on my own RHEL lab, the Windows Server notes come from the production environment I run, and every screenshot is real output: **56 chapters · 65 screenshots · 7 diagrams · device configs and PowerShell scripts**.
 
 <p align="center">
   <a href="https://github.com/shokrfy/linux-administration-handbook"><img src="assets/cards/linux-administration-handbook.svg" alt="Linux Administration Handbook" width="49%" /></a>
@@ -51,6 +51,7 @@ What I've studied, written up properly. The Linux and container notes were teste
   <a href="https://github.com/shokrfy/containers-with-podman"><img src="assets/cards/containers-with-podman.svg" alt="Containers with Podman" width="49%" /></a>
   <a href="https://github.com/shokrfy/aws-solutions-architect-notes"><img src="assets/cards/aws-solutions-architect-notes.svg" alt="AWS Solutions Architect notes" width="49%" /></a>
   <a href="https://github.com/shokrfy/ccna-networking-notes"><img src="assets/cards/ccna-networking-notes.svg" alt="CCNA networking notes" width="49%" /></a>
+  <a href="https://github.com/shokrfy/windows-server-ad-guide"><img src="assets/cards/windows-server-ad-guide.svg" alt="Windows Server and AD guide" width="49%" /></a>
 </p>
 
 ---

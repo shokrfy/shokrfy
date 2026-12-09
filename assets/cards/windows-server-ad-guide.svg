@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <radialGradient id="r" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#0078d4" stop-opacity="0.28"/><stop offset="1" stop-color="#0078d4" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect x="0.5" y="0.5" width="439" height="231" rx="14"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="231" rx="14" fill="url(#g)" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="439" height="231" rx="14" fill="url(#r)"/>
+  <rect x="0" y="0" width="440" height="5" fill="#0078d4" clip-path="url(#c)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="24" y="38" fill="#0078d4" font-size="12" font-weight="700" letter-spacing="2.5">WINDOWS SERVER</text>
+    <text x="416" y="38" fill="#8b949e" font-size="12" text-anchor="end" font-family="Consolas, monospace">PS&gt; Import-UsersFromCsv.ps1</text>
+    <text x="24" y="72" fill="#ffffff" font-size="25" font-weight="700">Windows Server &amp; AD</text>
+    <text x="24" y="99" fill="#c9d1d9" font-size="20" font-weight="300">From production</text>
+    <text x="24" y="124" fill="#8b949e" font-size="12.5">AD DS, DNS, DHCP, OUs, AGDLP, GPO, backup and</text>
+    <text x="24" y="141" fill="#8b949e" font-size="12.5">Tailscale for a second office. Real PS scripts.</text>
+    <text x="24" y="164" fill="#ffffff" font-size="22" font-weight="700">9<tspan fill="#8b949e" font-size="12" font-weight="400" dx="6">chapters</tspan></text><text x="144" y="164" fill="#ffffff" font-size="22" font-weight="700">5<tspan fill="#8b949e" font-size="12" font-weight="400" dx="6">PowerShell scripts</tspan></text>
+    <rect x="24" y="186" width="88" height="24" rx="12" fill="#0078d4" fill-opacity="0.14" stroke="#0078d4" stroke-opacity="0.55"/><text x="68" y="202.5" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle">AD DS</text><rect x="120" y="186" width="88" height="24" rx="12" fill="#0078d4" fill-opacity="0.14" stroke="#0078d4" stroke-opacity="0.55"/><text x="164" y="202.5" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle">GPO</text><rect x="216" y="186" width="88" height="24" rx="12" fill="#0078d4" fill-opacity="0.14" stroke="#0078d4" stroke-opacity="0.55"/><text x="260" y="202.5" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle">Tailscale</text>
+    <text x="416" y="203" fill="#0078d4" font-size="13" font-weight="600" text-anchor="end">Open →</text>
+  </g>
+</svg>
