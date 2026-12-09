@@ -43,12 +43,13 @@ up to the servers, Microsoft 365 and the business apps. I also take what I learn
 
 ### 📚 Documentation Library
 
-What I've studied, written up properly and tested on my own RHEL lab. Every screenshot is real output: **29 chapters · 59 lab screenshots**.
+What I've studied, written up properly. The Linux and container notes were tested on my own RHEL lab, and every screenshot is real output: **37 chapters · 59 lab screenshots · 4 architecture diagrams**.
 
 <p align="center">
   <a href="https://github.com/shokrfy/linux-administration-handbook"><img src="assets/cards/linux-administration-handbook.svg" alt="Linux Administration Handbook" width="49%" /></a>
   <a href="https://github.com/shokrfy/rhcsa-ex200-guide"><img src="assets/cards/rhcsa-ex200-guide.svg" alt="RHCSA EX200 guide" width="49%" /></a>
   <a href="https://github.com/shokrfy/containers-with-podman"><img src="assets/cards/containers-with-podman.svg" alt="Containers with Podman" width="49%" /></a>
+  <a href="https://github.com/shokrfy/aws-solutions-architect-notes"><img src="assets/cards/aws-solutions-architect-notes.svg" alt="AWS Solutions Architect notes" width="49%" /></a>
 </p>
 
 ---
