@@ -123,9 +123,12 @@ What I've studied, written up properly. The Linux and container notes were teste
 
 ### 🚀 Featured projects
 
+<p align="center">
+  <a href="https://github.com/shokrfy/terraform-aws-web-stack"><img src="assets/cards/terraform-aws-web-stack.svg" alt="terraform-aws-web-stack" width="98%" /></a>
+</p>
+
 | Project | What it shows | Stack |
 |---|---|---|
-| ⚙️ **[terraform-aws-web-stack](https://github.com/shokrfy/terraform-aws-web-stack)** | Two-AZ VPC, ALB and Auto Scaling in private subnets as reusable Terraform modules. 16 unit tests on a mocked provider, and a GitHub Actions pipeline: fmt, validate, test, TFLint, Trivy | `Terraform` `GitHub Actions` `ALB` `Auto Scaling` |
 | 🔒 **[aws-ec2-alb-https-certificate](https://github.com/shokrfy/aws-ec2-alb-https-certificate)** | HTTPS on EC2 behind an Application Load Balancer, with a public certificate from ACM and DNS validation | `EC2` `ALB` `ACM` `Route 53` |
 | 🗂️ **[efs-project](https://github.com/shokrfy/efs-project)** | Shared storage between two EC2 instances on Amazon EFS, with a CloudFormation template and Bash helper scripts | `EFS` `EC2` `CloudFormation` `Bash` |
 | 🏗️ **[efs-project-v2](https://github.com/shokrfy/efs-project-v2)** | Multi-AZ version: EC2 in two Availability Zones mounting one EFS file system over NFS | `EFS` `EC2` `Multi-AZ` `NFS` |
