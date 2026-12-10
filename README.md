@@ -91,7 +91,7 @@ What I've studied, written up properly. The Linux and container notes were teste
   </tr>
   <tr>
     <td><b>☁️ Cloud &amp; DevOps</b></td>
-    <td>AWS (EC2, S3, EFS, VPC, IAM, ALB, ACM, Route 53, RDS, CloudWatch, CloudFormation) · Microsoft 365 · Entra ID · Docker · Terraform · CI/CD</td>
+    <td>AWS (EC2, S3, EFS, VPC, IAM, ALB, ACM, Route 53, RDS, CloudWatch, CloudFormation) · Microsoft 365 · Entra ID · Docker · Terraform · GitHub Actions (CI/CD)</td>
   </tr>
   <tr>
     <td><b>🔐 Security</b></td>
@@ -125,6 +125,7 @@ What I've studied, written up properly. The Linux and container notes were teste
 
 | Project | What it shows | Stack |
 |---|---|---|
+| ⚙️ **[terraform-aws-web-stack](https://github.com/shokrfy/terraform-aws-web-stack)** | Two-AZ VPC, ALB and Auto Scaling in private subnets as reusable Terraform modules. 16 unit tests on a mocked provider, and a GitHub Actions pipeline: fmt, validate, test, TFLint, Trivy | `Terraform` `GitHub Actions` `ALB` `Auto Scaling` |
 | 🔒 **[aws-ec2-alb-https-certificate](https://github.com/shokrfy/aws-ec2-alb-https-certificate)** | HTTPS on EC2 behind an Application Load Balancer, with a public certificate from ACM and DNS validation | `EC2` `ALB` `ACM` `Route 53` |
 | 🗂️ **[efs-project](https://github.com/shokrfy/efs-project)** | Shared storage between two EC2 instances on Amazon EFS, with a CloudFormation template and Bash helper scripts | `EFS` `EC2` `CloudFormation` `Bash` |
 | 🏗️ **[efs-project-v2](https://github.com/shokrfy/efs-project-v2)** | Multi-AZ version: EC2 in two Availability Zones mounting one EFS file system over NFS | `EFS` `EC2` `Multi-AZ` `NFS` |
