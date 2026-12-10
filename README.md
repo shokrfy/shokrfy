@@ -125,6 +125,7 @@ What I've studied, written up properly. The Linux and container notes were teste
 
 <p align="center">
   <a href="https://github.com/shokrfy/terraform-aws-web-stack"><img src="assets/cards/terraform-aws-web-stack.svg" alt="terraform-aws-web-stack" width="98%" /></a>
+  <a href="https://github.com/shokrfy/smart-glove-project"><img src="assets/cards/signbridge.svg" alt="SignBridge: smart gloves and Android app" width="98%" /></a>
 </p>
 
 | Project | What it shows | Stack |
@@ -133,7 +134,6 @@ What I've studied, written up properly. The Linux and container notes were teste
 | 🗂️ **[efs-project](https://github.com/shokrfy/efs-project)** | Shared storage between two EC2 instances on Amazon EFS, with a CloudFormation template and Bash helper scripts | `EFS` `EC2` `CloudFormation` `Bash` |
 | 🏗️ **[efs-project-v2](https://github.com/shokrfy/efs-project-v2)** | Multi-AZ version: EC2 in two Availability Zones mounting one EFS file system over NFS | `EFS` `EC2` `Multi-AZ` `NFS` |
 | 🪣 **[aws-hands-on-labs](https://github.com/shokrfy/aws-hands-on-labs)** | The same S3 workflow done three ways: Console, AWS CLI and Python Boto3 (with presigned URLs) | `S3` `AWS CLI` `Boto3` |
-| 🧤 **[smart-glove-project](https://github.com/shokrfy/smart-glove-project)** | Graduation project: a smart glove for deaf people. Encrypted BLE link, on-device TFLite gesture model, Flutter app with Firebase Auth | `Flutter` `BLE` `TFLite` `Firebase` |
 
 ---
 
