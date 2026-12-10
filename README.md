@@ -43,7 +43,7 @@ up to the servers, Microsoft 365 and the business apps. I also take what I learn
 
 ### 📚 Documentation Library
 
-What I've studied, written up properly. The Linux and container notes were tested on my own RHEL lab, the Windows Server notes come from the production environment I run, and every screenshot is real output: **56 chapters · 65 screenshots · 7 diagrams · device configs and PowerShell scripts**.
+What I've studied, written up properly. The Linux and container notes were tested on my own RHEL lab, the CCNA lab was built and tested in Packet Tracer, the Windows Server notes come from the production environment I run, and every screenshot is real output: **58 chapters · 78 screenshots · 7 diagrams · device configs and PowerShell scripts**.
 
 <p align="center">
   <a href="https://github.com/shokrfy/linux-administration-handbook"><img src="assets/cards/linux-administration-handbook.svg" alt="Linux Administration Handbook" width="49%" /></a>
