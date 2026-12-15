@@ -125,6 +125,7 @@ What I've studied, written up properly. The Linux and container notes were teste
 
 <p align="center">
   <a href="https://github.com/shokrfy/terraform-aws-web-stack"><img src="assets/cards/terraform-aws-web-stack.svg" alt="terraform-aws-web-stack" width="98%" /></a>
+  <a href="https://github.com/shokrfy/document-control-automation"><img src="assets/cards/document-control-automation.svg" alt="document-control-automation: PowerShell submittal automation in production" width="98%" /></a>
   <a href="https://github.com/shokrfy/smart-glove-project"><img src="assets/cards/signbridge.svg" alt="SignBridge: smart gloves and Android app" width="98%" /></a>
 </p>
 
